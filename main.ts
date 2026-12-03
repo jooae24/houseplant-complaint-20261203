@@ -24,6 +24,10 @@ if (ENTRY.trim() !== ENTRY) {
 }
 // A doubled space reads as a typo, not a text message.
 if (/  /.test(ENTRY)) throw new Error("entry has a doubled space");
+// The brief rewards originality: no photosynthesis, drama-queen or bare-water-me.
+if (/photosynthesis|drama queen|water me/i.test(ENTRY)) {
+  throw new Error("entry leans on a recycled plant joke");
+}
 if (!/Day 7/i.test(ENTRY)) {
   // The brief demands a text after a week without water: the week must show.
   throw new Error("entry should read as a houseplant's text after a week");
