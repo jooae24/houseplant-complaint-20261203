@@ -12,6 +12,8 @@ The program validates the line against the 140-character and 20-word limits and 
 
 Three self-written variants were compared pairwise against the judge brief (reads as the plant's text after a week, real twist, original angle, plant character, tight line with the strongest word at the end). The "just the drink you promised the fern" variant lost on accusation — it pleads where the brief rewards a dry complaint — and a 21-word draft of the winner was cut to exactly 20 words by dropping "just"; the lawn-watering line won on a concrete betrayal with the sting at the end.
 
+A second pass added a cliché guard to main.ts so the text avoids recycled plant jokes.
+
 ## Run it
 
 ```sh
